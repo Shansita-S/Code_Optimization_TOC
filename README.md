@@ -1,4 +1,3 @@
-
 1. Code Optimizer 
 
 Performs simple compiler optimizations:
